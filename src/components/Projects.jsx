@@ -26,8 +26,8 @@ const Projects = () => {
             title: "Kurd Cut Web",
             category: "Web",
             descKey: "projects.kurdcutweb",
-            image: "/img/kurdcutweb.png",
-            techs: ["React", "Website", "Booking"],
+            image: "/img/kurdcut_web.png",
+            techs: ["React.js", "Tailwind CSS", "Booking System"],
             links: { github: null, live: "https://kurdcut.vercel.app/" },
             color: "#10b981"
         },
@@ -37,7 +37,7 @@ const Projects = () => {
             category: "Desktop",
             descKey: "projects.coffeeShop",
             image: "/img/cafe.png",
-            techs: ["java", "JavaFX", "MySQL"],
+            techs: ["Java", "JavaFX", "MySQL"],
             links: { github: "https://github.com/Rawyarrr", live: null },
             color: "#06b6d4"
         },
@@ -259,7 +259,7 @@ const Projects = () => {
                                     {/* Tech Stack */}
                                     <div className="flex flex-wrap gap-2 mb-4">
                                         {project.techs.map((tech, i) => (
-                                            <span key={i} className="text-xs font-mono text-text-secondary">
+                                            <span key={i} className="text-xs font-mono text-text-secondary px-0.5">
                                                 {tech}{i < project.techs.length - 1 && " •"}
                                             </span>
                                         ))}
