@@ -13,22 +13,22 @@ const Projects = () => {
     const projectsData = [
         {
             id: 1,
-            title: "Kurd Cut",
+            title: "NORA-نۆرە",
             category: "Mobile",
             descKey: "projects.kurdcut",
             image: "/img/kurdcut.png",
             techs: ["Flutter", "Dart", "Firebase", "REST APIs"],
-            links: { github: "https://github.com/Rawyarrr", live: "#" },
+            links: { github: "https://github.com/Rawyarrr", live: "https://www.norakrd.com/#customers" },
             color: "#f59e0b"
         },
         {
             id: 2,
-            title: "Kurd Cut Web",
+            title: "NORA Website",
             category: "Web",
-            descKey: "projects.kurdcutweb",
-            image: "/img/kurdcut_web.png",
+            descKey: "projects.noraweb",
+            image: "/img/norakrd.png",
             techs: ["React.js", "Tailwind CSS", "Booking System"],
-            links: { github: null, live: "https://kurdcut.vercel.app/" },
+            links: { github: null, live: "https://www.norakrd.com/" },
             color: "#10b981"
         },
         {
@@ -219,6 +219,8 @@ const Projects = () => {
                                         {project.links.github && (
                                             <motion.a
                                                 href={project.links.github}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
                                                 className="w-10 h-10 rounded-full glass flex items-center justify-center text-white hover:text-accent transition-colors"
                                                 whileHover={{ scale: 1.1 }}
                                             >
@@ -228,6 +230,8 @@ const Projects = () => {
                                         {project.links.live && (
                                             <motion.a
                                                 href={project.links.live}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
                                                 className="w-10 h-10 rounded-full glass flex items-center justify-center text-white hover:text-accent transition-colors"
                                                 whileHover={{ scale: 1.1 }}
                                             >
